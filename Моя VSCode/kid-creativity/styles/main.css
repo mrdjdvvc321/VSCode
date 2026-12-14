@@ -1,0 +1,174 @@
+@font-face {
+    font-family: 'Exo2';
+    src: url(../fonts/Exo2-Regular.woff);
+}
+@font-face {
+    font-family: 'Exo2';
+    src: url(../fonts/Exo2-Bold.woff);
+    font-weight: bold;
+}
+@font-face {
+    font-family: 'Exo2';
+    src: url(../fonts/Exo2-Italic.woff);
+    font-style: italic;
+}
+@font-face {
+    font-family: 'Exo2';
+    src: url(../fonts/Exo2-BoldItalic.woff);
+    font-weight: bold;
+    font-style: italic;
+}
+body { margin: 0; }
+.container {
+    min-width: 800px;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-rows: 20pt min-content;
+    grid-template-columns: 10pt 40pt 240pt 40pt 1fr 40pt 240pt 40pt
+                                                               10pt;
+    grid-auto-rows: 60pt min-content 160pt min-content;
+}
+header {
+    grid-row: 2 / 3;
+    grid-column: 2 / 9;
+    font-family: Exo2;
+    text-align: right;
+    background: no-repeat url(../images/kids.jpg)
+                          30pt center / 140pt auto,
+                linear-gradient(to left, yellow 0, yellow 500pt,
+                                                     white 100%);
+}
+.heading1, .heading2 {
+    margin: 0;
+    font-size: 36pt;
+    font-weight: bold;
+}
+.heading1 {
+    letter-spacing: 12pt;
+    margin-left: calc(100% - 290pt);
+    margin-right: 8pt;
+    padding: 10pt 20pt 0 0;
+    border-bottom: thick solid brown;
+    transform: skewX(15deg) scaleX(1.8);
+    transform-origin: right;
+}
+.heading2 {
+    padding: 0 20pt 10pt 0;
+    transform: skewX(-15deg);
+}
+.heading h2 {
+    font: bold 28pt Exo2;
+    text-align: center;
+    margin: 0;
+    padding: 10pt;
+}
+.good1-heading {
+    grid-row: 4 / 5;
+    grid-column: 2 / 5;
+    background-color: greenyellow;
+}
+.good1-left {
+    grid-row: 5 / 6;
+    grid-column: 2 / 3;
+    background-color: orange;
+}
+.image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.good1-center {
+    grid-row: 5 / 6;
+    grid-column: 3 / 4;
+}
+.good1-right {
+    grid-row: 5 / 6;
+    grid-column: 4 / 5;
+    background-color: orange;
+}
+.footing {
+    font: bold italic 24pt Exo2;
+    text-align: right;
+    margin: 0;
+    padding: 6pt;
+}
+.good1-footing {
+    grid-row: 6 / 7;
+    grid-column: 2 / 5;
+    background-color: cyan;
+}
+.good2-heading {
+    grid-row: 4 / 5;
+    grid-column: 6 / 9;
+    background-color: tomato;
+}
+.good2-left {
+    grid-row: 5 / 6;
+    grid-column: 6 / 7;
+    background-color: lime;
+}
+.good2-center {
+    grid-row: 5 / 6;
+    grid-column: 7 / 8;
+}
+.good2-right {
+    grid-row: 5 / 6;
+    grid-column: 8 / 9;
+    background-color: lime;
+}
+.good2-footing {
+    grid-row: 6 / 7;
+    grid-column: 6 / 9;
+    background-color: orangered;
+}
+.good3-heading {
+    grid-row: 8 / 9;
+    grid-column: 2 / 5;
+    color: white;
+    background-color: navy;
+}
+.good3-left {
+    grid-row: 9 / 10;
+    grid-column: 2 / 3;
+    background-color: orangered;
+}
+.good3-center {
+    grid-row: 9 / 10;
+    grid-column: 3 / 4;
+}
+.good3-right {
+    grid-row: 9 / 10;
+    grid-column: 4 / 5;
+    background-color: orangered;
+}
+.good3-footing {
+    grid-row: 10 / 11;
+    grid-column: 2 / 5;
+    background-color: magenta;
+}
+.good4-heading {
+    grid-row: 8 / 9;
+    grid-column: 6 / 9;
+    background-color: lightyellow;
+}
+.good4-left {
+    grid-row: 9 / 10;
+    grid-column: 6 / 7;
+    background-color: whitesmoke;
+}
+.good4-center {
+    grid-row: 9 / 10;
+    grid-column: 7 / 8;
+}
+.good4-right {
+    grid-row: 9 / 10;
+    grid-column: 8 / 9;
+    background-color: whitesmoke;
+}
+.good4-footing {
+    grid-row: 10 / 11;
+    grid-column: 6 / 9;
+    background-color: lightcyan;
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тригонометрия</title>
+</head>
+<body>
+    <form>
+        <p>
+            Введите угол в градусах: 
+            <input id="angle" type="number" step="any">
+        </p>
+    </form>
+    <p id="result-sin"></p>
+    <p id="result-cos"></p>
+    <p id="result-tan"></p>
+    <script>
+        const angleInput = document.getElementById('angle');
+        const resSin = document.getElementById('result-sin');
+        const resCos = document.getElementById('result-cos');
+        const resTan = document.getElementById('result-tan');
+        angleInput.addEventListener('input', function() {
+            let degrees = parseFloat(this.value);
+            if (isNaN(degrees)) {
+                resSin.textContent = '';
+                resCos.textContent = '';
+                resTan.textContent = '';
+                return;
+            }
+            let radians = degrees * Math.PI / 180;
+            resSin.textContent = 'Синус: ' + Math.sin(radians).toFixed(3);
+            resCos.textContent = 'Косинус: ' + Math.cos(radians).toFixed(3);
+            resTan.textContent = 'Тангенс: ' + Math.tan(radians).toFixed(3);
+        });
+    </script>
+</body>
+</html>

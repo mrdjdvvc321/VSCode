@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Преобразователь величин</title>
+</head>
+<body>
+    <form>
+        <p>
+            <input id="inches" placeholder="Введите дюймы">
+        </p>
+    </form>
+    <p id="millimeters"></p>
+    <script>
+        const inches = document.getElementById('inches');
+        const millimeters = document.getElementById('millimeters');
+
+        function onInchesInput() {
+            const inchesS = this.value;
+            const inchesN = parseFloat(inchesS);
+            if (isNaN(inchesN)) {
+                millimeters.textContent = '';
+                return;
+            }
+            const mms = (inchesN * 25.4).toFixed(3);
+            
+            millimeters.textContent = mms + ' мм';
+        }
+        inches.addEventListener('input', onInchesInput);
+    </script>
+</body>
+</html>

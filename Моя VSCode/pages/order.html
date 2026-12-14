@@ -1,0 +1,93 @@
+<!doctype html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="../styles/2.1.css">
+        <meta name="viewport"
+              content="width=device-width, initial-scale=1">
+        <title>Заказ блюд :: Йокогама: суши-бар</title>
+    </head>
+    <body>
+        <div class="container">
+            <header>
+                <h1 class="header1">Йокогама</h1>
+                <h1 class="header2">Суши-бар</h1>
+            </header>
+            <nav>
+                <div><a href="../index.html">Главная</a></div>
+                <div><a href="sashimi.html">Сашими</a></div>
+                <div><a href="sushi.html">Суши</a></div>
+                <div><a href="rolls.html">Роллы</a></div>
+                <div><a href="price-list.html">Прайс-лист</a></div>
+                <div>Заказ</div>
+            </nav>
+            <main>
+                <h2>Заказ блюд</h2>
+                <form action="mailto:order@yokogama.ru" method="post"
+                    enctype="text/plain">
+                    <p>
+                        <label for="name">Как к Вам обращаться?</label><br>
+                        <input name="name" id="name" required>
+                        <span></span>
+                    </p>
+                    <p>
+                        <label for="dishes">Что желаете заказать?</label><br>
+                        <select name="dishes" id="dishes" size="6" multiple required>
+                            <optgroup label="Суши">
+                                <option value="chukka">Чукка</option>
+                                <option value="maguro">Магуро</option>
+                                <option value="tobiko">Тобико</option>
+                            </optgroup>
+                            <optgroup label="Сашими">
+                                <option value="unagi">Унаги</option>
+                                <option value="hamachi">Хамачи</option>
+                            </optgroup>
+                            <optgroup label="Роллы">
+                                <option value="kunsei_batakon">Кунсэй батакон</option>
+                                <option value="arigato">Аригато</option>
+                                <option value="mexican">Мексиканский</option>
+                            </optgroup>
+                        </select>
+                        <span></span>
+                    </p>
+                    <p>
+                        <label for="phone">Ваш телефон:</label><br>
+                        <input type="tel" name="phone" id="phone" required>
+                        <span></span>
+                    </p>
+                    <fieldset>
+                        <legend>Дополнительно</legend>
+                        <p>
+                            Упаковка:<br>
+                            <input type="radio" name="package" id="package1"
+                                value="standard" checked>
+                            <label for="package1"> стандартная</label><br>
+                            <input type="radio" name="package" id="package2" value="gift">
+                            <label for="package2"> подарочная</label><br>
+                            <input type="radio" name="package" id="package3" value="eco">
+                            <label for="package3"> экологически чистая</label>
+                        </p>
+                        <p>
+                            <input type="checkbox" name="urgent" id="urgent">
+                            <label for="urgent">Срочный заказ</label>
+                        </p>
+                        <p>
+                            <label for="addenda">Примечания:</label><br>
+                            <textarea name="addenda" id="addenda" cols="40" rows="5"></textarea>
+                        </p>
+                    </fieldset>
+                    <p>
+                        <button type="submit">
+                            <p>Заказать</p>
+                            <p><img src="../images/sushi-button.jpg"></p>
+                        </button>
+                    </p>
+                </form>
+            </main>
+            <footer>
+                <address>Наш адрес: ул. Зеленая, 17.</address>
+                <p>&copy; читатели книги.</p>
+            </footer>
+        </div>
+    </body>
+</html>
